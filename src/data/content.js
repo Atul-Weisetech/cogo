@@ -1265,3 +1265,13 @@ export const blogPage = {
   },
   empty: "No stories in this category yet. Check back soon.",
 };
+
+export const notFound = {
+  title: "This route",
+  highlight: "doesn't exist.",
+  code: "404",
+  label: "Not found",
+  lead: "Let's get back on track",
+  home: { label: "Go Home", href: "#home" },
+  help: { label: "Get Help", href: HELP_PAGE },
+};

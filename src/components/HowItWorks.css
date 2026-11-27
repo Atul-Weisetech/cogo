@@ -9,7 +9,7 @@
   min-height: 360px;
   display: flex;
   align-items: center;
-  padding-block: clamp(48px, 6vw, 76px);
+  padding-block: clamp(48px, 5.3vw, 100px);
   /*
    * No overlay needed: banner.png is ~12% opaque, so on this navy ground it
    * resolves to a faint skyline, maroon road and dark-green car by itself.
@@ -65,45 +65,51 @@
   text-align: center;
   font-size: clamp(30px, 4.6vw, 48px);
   font-weight: 800;
-  margin-bottom: clamp(28px, 4vw, 44px);
+  margin-bottom: clamp(28px, 1.75vw, 34px);
 }
 
+/* centred block, so the second column starts just right of the title's midpoint */
 .hiw__columns {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(24px, 5vw, 72px);
-  max-width: 900px;
+  gap: 24px;
+  max-width: clamp(760px, 62vw, 1180px);
+  margin-inline: auto;
 }
 
 .hiw-col__title {
-  font-size: clamp(20px, 2.4vw, 26px);
-  font-weight: 600;
-  margin-bottom: 18px;
+  font-size: clamp(22px, 1.7vw, 32px);
+  font-weight: 500;
+  margin-bottom: 22px;
 }
 
 .hiw-col__steps {
   display: grid;
-  gap: 14px;
+  gap: clamp(14px, 1.05vw, 20px);
+  /* drop the browser's default list indent so the numbers line up under the heading */
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .hiw-step {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
 }
 
 .hiw-step__num {
   flex-shrink: 0;
   display: grid;
   place-items: center;
-  width: 28px;
-  height: 28px;
+  width: clamp(28px, 1.8vw, 34px);
+  aspect-ratio: 1;
   border-radius: 50%;
   background: var(--green);
   color: #fff;
   font-family: var(--font-head);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: clamp(13px, 0.95vw, 18px);
+  font-weight: 600;
 }
 
 .hiw-step__text {
